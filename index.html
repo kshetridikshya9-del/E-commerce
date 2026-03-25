@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxe — Modern Fashion Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">Lux<span>é</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="product.html">Collections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="#"><i class="fa-regular fa-heart"></i></a>
+        <a href="#" class="cart-icon">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge">3</span>
+        </a>
+        <a href="#"><i class="fa-regular fa-user"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="section-label"><i class="fa-solid fa-star"></i> New Collection 2025</p>
+        <h1>Elevate Your <em>Style</em> Statement</h1>
+        <p>Discover curated fashion that blends timeless elegance with contemporary edge. Premium quality, thoughtfully designed for the modern individual.</p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="product.html" class="btn btn-white">View Lookbook</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700&q=80"
+          alt="Fashion Model"
+          class="hero-img"
+        />
+        <div class="hero-badge">
+          <span class="number">500+</span>
+          <span class="label">Products</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS BAR ===== -->
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-number">12K+</span>
+        <span class="stat-label">Happy Customers</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">500+</span>
+        <span class="stat-label">Products</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">40+</span>
+        <span class="stat-label">Brands</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">4.9★</span>
+        <span class="stat-label">Avg Rating</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="section" style="background: var(--white);">
+    <div class="page-container">
+      <div class="section-header">
+        <div class="section-header-left">
+          <p class="section-label">Browse by</p>
+          <h2>Shop by Category</h2>
+          <p>Find exactly what you're looking for</p>
+        </div>
+        <a href="shop.html" class="btn btn-outline">All Categories <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&q=80" alt="Women" />
+          <div class="category-overlay">
+            <div>
+              <h3>Women</h3>
+              <span>240 Products</span>
+            </div>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=400&q=80" alt="Men" />
+          <div class="category-overlay">
+            <div>
+              <h3>Men</h3>
+              <span>180 Products</span>
+            </div>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Accessories" />
+          <div class="category-overlay">
+            <div>
+              <h3>Accessories</h3>
+              <span>95 Products</span>
+            </div>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Footwear" />
+          <div class="category-overlay">
+            <div>
+              <h3>Footwear</h3>
+              <span>120 Products</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <section class="section">
+    <div class="page-container">
+      <div class="section-header">
+        <div class="section-header-left">
+          <p class="section-label">Hand-picked for you</p>
+          <h2>Featured Products</h2>
+          <p>Our most loved pieces this season</p>
+        </div>
+        <a href="shop.html" class="btn btn-outline">View All <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="products-grid">
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80" alt="Silk Slip Dress" />
+            <span class="product-tag new">New</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women · Dresses</p>
+            <h3 class="product-name"><a href="product.html">Silk Slip Dress</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$129.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80" alt="Classic Trench Coat" />
+            <span class="product-tag sale">Sale</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women · Coats</p>
+            <h3 class="product-name"><a href="product.html">Classic Trench Coat</a></h3>
+            <div class="product-footer">
+              <span class="product-price">
+                <span class="old-price">$249.00</span>$189.00
+              </span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&q=80" alt="Leather Jacket" />
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Men · Jackets</p>
+            <h3 class="product-name"><a href="product.html">Leather Biker Jacket</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$299.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="Handbag" />
+            <span class="product-tag new">New</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Accessories · Bags</p>
+            <h3 class="product-name"><a href="product.html">Structured Leather Bag</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$179.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMO BANNER ===== -->
+  <section class="promo-banner">
+    <div class="promo-inner">
+      <p class="section-label">Limited Time</p>
+      <h2>Summer Sale — Up to 40% Off</h2>
+      <p>Our biggest sale of the year. Shop premium fashion at unbeatable prices. Ends July 31st.</p>
+      <a href="shop.html" class="btn btn-primary">Shop the Sale <i class="fa-solid fa-tag"></i></a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Lux<span>é</span></a>
+        <p>Curating timeless fashion for the modern individual. Quality, style, and sustainability at the heart of everything we do.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Women</a></li>
+          <li><a href="shop.html">Men</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">Sale</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Luxé. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

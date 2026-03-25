@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Luxé</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">Lux<span>é</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="product.html">Collections</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="#"><i class="fa-regular fa-heart"></i></a>
+        <a href="#" class="cart-icon">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge">3</span>
+        </a>
+        <a href="#"><i class="fa-regular fa-user"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTACT HERO -->
+  <section class="contact-hero">
+    <p class="section-label" style="color: var(--accent);">We'd love to hear from you</p>
+    <h1>Get in Touch</h1>
+    <p>Our team is here to help — reach out anytime</p>
+  </section>
+
+  <!-- CONTACT LAYOUT -->
+  <div class="contact-layout">
+
+    <!-- LEFT: CONTACT INFO -->
+    <div class="contact-info">
+      <h2>Visit Our Store</h2>
+      <p>
+        Whether you have a question about an order, need styling advice, or simply want to say hello — 
+        we're always happy to chat. Visit us in-store or reach out via any of the channels below.
+      </p>
+
+      <div class="info-cards">
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="info-text">
+            <h4>Our Location</h4>
+            <p>42 Fashion Avenue, Soho<br />New York, NY 10012</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="info-text">
+            <h4>Phone</h4>
+            <p>+1 (212) 555-0192</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="info-text">
+            <h4>Email</h4>
+            <p>hello@luxe-store.com</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+          <div class="info-text">
+            <h4>Store Hours</h4>
+            <p>Mon – Sat: 10am – 8pm<br />Sunday: 11am – 6pm</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Social -->
+      <div style="margin-top: 2rem;">
+        <p style="font-size: 0.82rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--primary); margin-bottom: 1rem;">Follow Us</p>
+        <div style="display: flex; gap: 0.8rem;">
+          <a href="#" style="width:40px;height:40px;background:var(--primary);color:var(--white);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;transition:background 0.3s ease;" onmouseover="this.style.background='var(--accent)';this.style.color='var(--primary)'" onmouseout="this.style.background='var(--primary)';this.style.color='var(--white)'"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" style="width:40px;height:40px;background:var(--primary);color:var(--white);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;transition:background 0.3s ease;" onmouseover="this.style.background='var(--accent)';this.style.color='var(--primary)'" onmouseout="this.style.background='var(--primary)';this.style.color='var(--white)'"><i class="fa-brands fa-pinterest"></i></a>
+          <a href="#" style="width:40px;height:40px;background:var(--primary);color:var(--white);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;transition:background 0.3s ease;" onmouseover="this.style.background='var(--accent)';this.style.color='var(--primary)'" onmouseout="this.style.background='var(--primary)';this.style.color='var(--white)'"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" style="width:40px;height:40px;background:var(--primary);color:var(--white);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;transition:background 0.3s ease;" onmouseover="this.style.background='var(--accent)';this.style.color='var(--primary)'" onmouseout="this.style.background='var(--primary)';this.style.color='var(--white)'"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: CONTACT FORM -->
+    <div class="contact-form-wrap">
+      <h3>Send Us a Message</h3>
+      <p>Fill in the form below and we'll get back to you within 24 hours.</p>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="first-name">First Name</label>
+          <input type="text" id="first-name" placeholder="Jane" />
+        </div>
+        <div class="form-group">
+          <label for="last-name">Last Name</label>
+          <input type="text" id="last-name" placeholder="Doe" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="jane@example.com" />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number (Optional)</label>
+        <input type="tel" id="phone" placeholder="+1 (000) 000-0000" />
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <select id="subject">
+          <option value="" disabled selected>Select a topic</option>
+          <option>Order Inquiry</option>
+          <option>Returns & Exchanges</option>
+          <option>Styling Advice</option>
+          <option>Wholesale & Partnership</option>
+          <option>General Question</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message" placeholder="Tell us how we can help you..."></textarea>
+      </div>
+
+      <button type="button" class="btn btn-primary form-submit">
+        Send Message <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- MAP PLACEHOLDER -->
+  <div style="background: var(--light-gray); height: 300px; display: flex; align-items: center; justify-content: center; margin-top: 2rem; border-top: 1px solid var(--border);">
+    <div style="text-align: center; color: var(--mid-gray);">
+      <i class="fa-solid fa-map-location-dot" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem; display: block;"></i>
+      <p style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text);">42 Fashion Avenue, Soho, New York</p>
+      <p style="font-size: 0.85rem; margin-top: 0.4rem;">Embed your Google Maps iframe here</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Lux<span>é</span></a>
+        <p>Curating timeless fashion for the modern individual. Quality, style, and sustainability at the heart of everything we do.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Women</a></li>
+          <li><a href="shop.html">Men</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">Sale</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Luxé. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

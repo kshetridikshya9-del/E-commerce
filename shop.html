@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dikshya Store</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">DS<span>é</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" class="active">Shop</a></li>
+        <li><a href="product.html">Collections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="#"><i class="fa-regular fa-heart"></i></a>
+        <a href="#" class="cart-icon">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge">3</span>
+        </a>
+        <a href="#"><i class="fa-regular fa-user"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- SHOP HERO -->
+  <section class="shop-hero">
+    <h1>Our Collection</h1>
+    <p>Discover over 500 curated pieces for every occasion</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> /
+      <span>Shop</span>
+    </div>
+  </section>
+
+  <!-- SHOP LAYOUT -->
+  <div class="shop-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="filter-block">
+        <h4>Categories</h4>
+        <ul class="filter-list">
+          <li><input type="checkbox" id="cat-all" checked /> <label for="cat-all">All Products</label></li>
+          <li><input type="checkbox" id="cat-women" /> <label for="cat-women">Women (240)</label></li>
+          <li><input type="checkbox" id="cat-men" /> <label for="cat-men">Men (180)</label></li>
+          <li><input type="checkbox" id="cat-acc" /> <label for="cat-acc">Accessories (95)</label></li>
+          <li><input type="checkbox" id="cat-foot" /> <label for="cat-foot">Footwear (120)</label></li>
+        </ul>
+      </div>
+
+      <div class="filter-block">
+        <h4>Price Range</h4>
+        <div class="price-range">
+          <input type="number" class="price-input" placeholder="$0" min="0" />
+          <span>—</span>
+          <input type="number" class="price-input" placeholder="$500" max="1000" />
+        </div>
+      </div>
+
+      <div class="filter-block">
+        <h4>Size</h4>
+        <ul class="filter-list">
+          <li><input type="checkbox" id="xs" /> <label for="xs">XS</label></li>
+          <li><input type="checkbox" id="s" /> <label for="s">S</label></li>
+          <li><input type="checkbox" id="m" /> <label for="m">M</label></li>
+          <li><input type="checkbox" id="l" /> <label for="l">L</label></li>
+          <li><input type="checkbox" id="xl" /> <label for="xl">XL</label></li>
+        </ul>
+      </div>
+
+      <div class="filter-block">
+        <h4>Availability</h4>
+        <ul class="filter-list">
+          <li><input type="checkbox" id="in-stock" checked /> <label for="in-stock">In Stock</label></li>
+          <li><input type="checkbox" id="on-sale" /> <label for="on-sale">On Sale</label></li>
+          <li><input type="checkbox" id="new-arr" /> <label for="new-arr">New Arrivals</label></li>
+        </ul>
+      </div>
+
+    </aside>
+
+    <!-- PRODUCTS AREA -->
+    <main>
+      <div class="shop-toolbar">
+        <p class="result-count">Showing <strong>24</strong> of <strong>500+</strong> products</p>
+        <select class="sort-select">
+          <option>Sort: Featured</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+          <option>Newest First</option>
+          <option>Best Selling</option>
+        </select>
+      </div>
+
+      <div class="shop-products-grid">
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80" alt="Silk Slip Dress" />
+            <span class="product-tag new">New</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women · Dresses</p>
+            <h3 class="product-name"><a href="product.html">Silk Slip Dress</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$129.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80" alt="Classic Trench Coat" />
+            <span class="product-tag sale">Sale</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women · Coats</p>
+            <h3 class="product-name"><a href="product.html">Classic Trench Coat</a></h3>
+            <div class="product-footer">
+              <span class="product-price"><span class="old-price">$249.00</span>$189.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&q=80" alt="Leather Jacket" />
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Men · Jackets</p>
+            <h3 class="product-name"><a href="product.html">Leather Biker Jacket</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$299.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="Structured Bag" />
+            <span class="product-tag new">New</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Accessories · Bags</p>
+            <h3 class="product-name"><a href="product.html">Structured Leather Bag</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$179.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=400&q=80" alt="Linen Blazer" />
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women · Blazers</p>
+            <h3 class="product-name"><a href="product.html">Linen Oversized Blazer</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$159.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Sneakers" />
+            <span class="product-tag sale">Sale</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Footwear · Sneakers</p>
+            <h3 class="product-name"><a href="product.html">Canvas Court Sneaker</a></h3>
+            <div class="product-footer">
+              <span class="product-price"><span class="old-price">$120.00</span>$85.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&q=80" alt="Knit Sweater" />
+            <span class="product-tag new">New</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Men · Knitwear</p>
+            <h3 class="product-name"><a href="product.html">Merino Wool Sweater</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$139.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Crossbody Bag" />
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Accessories · Bags</p>
+            <h3 class="product-name"><a href="product.html">Mini Crossbody Bag</a></h3>
+            <div class="product-footer">
+              <span class="product-price">$99.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&q=80" alt="Wrap Dress" />
+            <span class="product-tag sale">Sale</span>
+            <button class="product-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Women · Dresses</p>
+            <h3 class="product-name"><a href="product.html">Floral Wrap Dress</a></h3>
+            <div class="product-footer">
+              <span class="product-price"><span class="old-price">$115.00</span>$79.00</span>
+              <button class="btn-cart"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Lux<span>é</span></a>
+        <p>Curating timeless fashion for the modern individual. Quality, style, and sustainability at the heart of everything we do.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Women</a></li>
+          <li><a href="shop.html">Men</a></li>
+          <li><a href="shop.html">Accessories</a></li>
+          <li><a href="shop.html">Sale</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Luxé. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
